@@ -1,0 +1,13 @@
+# HILDA unit-record data and files derived from them must not be committed
+*.dta
+*.sav
+*.rds
+*.RData
+*.rda
+results/
+
+# R and Word working files
+.Rhistory
+.Rapp.history
+.Rproj.user/
+~$*
